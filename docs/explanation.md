@@ -1,8 +1,8 @@
-# Explanation: why hashline-pi looks like this
+# Design notes: why hashline-pi looks like this
 
-Diátaxis "explanation" doc. Not a task recipe (see `how-to.md`), not a
-grammar spec (see `reference.md`), and not a walkthrough (see
-`tutorial.md`). Instead, the tradeoffs.
+The tradeoffs behind the shape of the tool. For a walkthrough see
+`tutorial.md`, for task recipes see `how-to.md`, and for the grammar
+see `reference.md`.
 
 ## Why line-anchored patches instead of unified diff
 

@@ -1,6 +1,6 @@
-# How-to
+# Common tasks
 
-Task-oriented recipes for using the `hashline` tool from a Pi coding agent.
+Recipes for using the `hashline` tool from a Pi coding agent.
 
 ## Replace a single line
 

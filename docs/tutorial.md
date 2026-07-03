@@ -1,4 +1,4 @@
-# Tutorial: your first hashline patch
+# Get started: your first hashline patch
 
 This is a hands-on walkthrough. By the end you'll have wired
 `hashline-pi` into a Pi installation, watched the tool refuse a stale
@@ -147,12 +147,12 @@ rm -rf /tmp/hashline-tutorial
 
 ## Where next
 
-- `docs/how-to.md` — task recipes for common editing patterns.
+- `docs/how-to.md` — recipes for common editing patterns.
 - `docs/reference.md` — the full grammar, header shape, and error
   message glossary.
-- `docs/explanation.md` — why the design looks like this (tag-based
-  anchoring, preflight-vs-commit atomicity, the 4-hex tag collision
-  math, why the shipped extension jails writes and the vendored core
-  seam does not).
+- `docs/explanation.md` — design notes: tag-based anchoring,
+  preflight-vs-commit atomicity, the 4-hex tag collision math, and
+  why the shipped extension jails writes while the vendored core seam
+  does not.
 - `src/vendor/prompt.md` — the tool description string that ships to
   the model. Read this if you're wondering what the LLM sees.

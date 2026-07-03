@@ -1,6 +1,7 @@
-# Reference
+# Patch language
 
-Reference material for the hashline patch language and the extension surface.
+The grammar, header shape, and enforced invariants for hashline patches
+and the shipped extension surface.
 
 ## Patch grammar
 
